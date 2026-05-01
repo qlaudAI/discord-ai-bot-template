@@ -1,0 +1,23 @@
+name = "discord-ai-bot"
+main = "src/index.ts"
+compatibility_date = "2025-04-01"
+compatibility_flags = ["nodejs_compat"]
+
+# KV stores per-Discord-user → qlaud key mappings.
+# `wrangler kv:namespace create USER_KEYS` to provision; paste the id below.
+[[kv_namespaces]]
+binding = "USER_KEYS"
+id = "REPLACE_ME_KV_NAMESPACE_ID"
+
+[vars]
+# Public — set in Discord developer portal:
+DISCORD_APPLICATION_ID = "REPLACE_ME"
+# Default monthly spend cap per Discord member (USD, server admin can override).
+DEFAULT_USER_CAP_USD = "2"
+# Default model — claude-haiku-4-5 is the right cheap default for chat bots.
+DEFAULT_MODEL = "claude-haiku-4-5"
+
+# Secrets (set via `wrangler secret put`):
+#   DISCORD_PUBLIC_KEY   — Discord application public key (signature verification)
+#   DISCORD_BOT_TOKEN    — bot token from the Discord developer portal
+#   QLAUD_MASTER_KEY     — qlk_live_… (mints per-user keys)
