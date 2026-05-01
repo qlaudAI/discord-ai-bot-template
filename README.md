@@ -20,7 +20,7 @@ The two are functionally identical — pick whichever matches the stack you alre
 
 Cloudflare:
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https%3A%2F%2Fgithub.com%2FqlaudAI%2Fdiscord-ai-bot-template)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https%3A%2F%2Fgithub.com%2FqlaudAI%2Fdiscord-ai-bot-template%2Ftree%2Fmain%2Fcloudflare)
 
 Vercel (uses the `vercel/` subdirectory):
 

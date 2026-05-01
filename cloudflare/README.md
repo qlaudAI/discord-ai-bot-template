@@ -4,7 +4,7 @@ Cloudflare Workers + KV + qlaud per-user spending caps. Tightest cold start (~5m
 
 ## Deploy to Cloudflare
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https%3A%2F%2Fgithub.com%2FqlaudAI%2Fdiscord-ai-bot-template)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https%3A%2F%2Fgithub.com%2FqlaudAI%2Fdiscord-ai-bot-template%2Ftree%2Fmain%2Fcloudflare)
 
 The button forks the repo, runs `wrangler deploy`, and sets up the KV namespace. After it finishes you still need to:
 1. Set secrets via `wrangler secret put` (see below).
